@@ -1,0 +1,90 @@
+{
+  "source": "simulated_persona",
+  "session_id": "sim_marco_eu_student",
+  "messages": [
+    {
+      "sender": "user",
+      "text": "Moving to the NL, do I need a permit?"
+    },
+    {
+      "sender": "bot",
+      "text": "Are you a citizen of an EU/EEA country (the 27 EU countries plus Norway, Iceland and Liechtenstein) or Switzerland? You can also just tell me your country."
+    },
+    {
+      "sender": "user",
+      "text": "Yes"
+    },
+    {
+      "sender": "bot",
+      "text": "Could you tell me which country you are from?"
+    },
+    {
+      "sender": "user",
+      "text": "Italyy"
+    },
+    {
+      "sender": "bot",
+      "text": "Got it—Italy is an EU/EEA country."
+    },
+    {
+      "sender": "bot",
+      "text": "Are you planning to stay in the Netherlands for longer than 4 months? (Yes, longer than 4 months / No, 4 months or less)"
+    },
+    {
+      "sender": "user",
+      "text": "1 year for my master's degree"
+    },
+    {
+      "sender": "bot",
+      "text": "As a citizen of Italy, since you are an EU/EEA/Swiss citizen staying longer than 4 months, you do not need a residence permit. However, you must register in the municipal personal records database (BRP) within 5 days of arrival to get your BSN."
+    },
+    {
+      "sender": "bot",
+      "text": "Would you like step-by-step municipal registration instructions and the link for your city? You can say yes, or just name the Dutch city you're moving to."
+    },
+    {
+      "sender": "user",
+      "text": "What do you mean? Yes please show me how to register"
+    },
+    {
+      "sender": "bot",
+      "text": "Which Dutch city or municipality do you live in (or are moving to)?"
+    },
+    {
+      "sender": "user",
+      "text": "Nijmeegn"
+    },
+    {
+      "sender": "bot",
+      "text": "To register in Nijmegen:\n1. Book a registration appointment via https://www.nijmegen.nl/diensten/verhuizen-en-inschrijven/ (or call 14 024).\n2. Bring a valid passport or ID card, proof of address (rental contract, purchase contract, or signed permission from the main resident), and—if applicable—your residence permit and legalised birth/marriage certificate.\n3. After the appointment, you will receive your BSN and proof of registration (bewijs van inschrijving)."
+    },
+    {
+      "sender": "bot",
+      "text": "Is there anything else I can help you with today?"
+    },
+    {
+      "sender": "user",
+      "text": "Yes, I have another question"
+    },
+    {
+      "sender": "bot",
+      "text": "Sure! What else would you like to ask about (for example a letter term, local taxes, registration, DigiD, or housing)?"
+    },
+    {
+      "sender": "user",
+      "text": "What does 'woz waarde' mean?"
+    },
+    {
+      "sender": "bot",
+      "text": "The 'WOZ-waarde' is the official estimated market value of a home, determined every year by the municipality. Important: you do **not** have to pay this large amount—it is only a reference value used to calculate property taxes (which homeowners pay; residential tenants do not pay homeowner OZB).\nLet me know if you have a follow-up question, want to check another topic, or would like to share a letter or screenshot."
+    },
+    {
+      "sender": "user",
+      "text": "No, that's all thanks"
+    },
+    {
+      "sender": "bot",
+      "text": "Alright! Good luck, and feel free to come back anytime if you have another question. Goodbye!"
+    }
+  ]
+}

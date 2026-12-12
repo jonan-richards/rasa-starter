@@ -1,0 +1,122 @@
+{
+  "source": "simulated_persona",
+  "session_id": "sim_tariq_out_of_scope_referrals",
+  "messages": [
+    {
+      "sender": "user",
+      "text": "Where can I buy a used bicycle?"
+    },
+    {
+      "sender": "bot",
+      "text": "Sorry, I can't help with that specific request. Right now I can help you with:\n• Explaining terms from official Dutch letters and summarising pasted letters\n• Questions about local taxes (waste, sewage, property, water board, remission)\n• Residence permit and BRP/RNI registration requirements when moving to the Netherlands\n• DigiD requirements and steps for reporting a move\n• Where to report landlord or employer-housing issues"
+    },
+    {
+      "sender": "user",
+      "text": "???"
+    },
+    {
+      "sender": "bot",
+      "text": "Sorry, I didn't quite catch that—could you rephrase it?"
+    },
+    {
+      "sender": "user",
+      "text": "blabla"
+    },
+    {
+      "sender": "bot",
+      "text": "Sorry, I didn't quite catch that—could you rephrase it?"
+    },
+    {
+      "sender": "user",
+      "text": "zzz"
+    },
+    {
+      "sender": "bot",
+      "text": "I'm sorry, I'm still having trouble understanding. For personal help, you can contact your local municipality (for example Nijmegen on 14 024 or nijmegen.nl) or call 1400 for general government information. You can also try asking me in a different way."
+    },
+    {
+      "sender": "user",
+      "text": "What does 'qzxwvut' mean?"
+    },
+    {
+      "sender": "bot",
+      "text": "Sorry, I didn't recognise that term. Could you check the spelling, share the exact Dutch phrase, or paste part of the letter?"
+    },
+    {
+      "sender": "user",
+      "text": "qqqwww"
+    },
+    {
+      "sender": "bot",
+      "text": "Sorry, I didn't recognise that term. Could you check the spelling, share the exact Dutch phrase, or paste part of the letter?"
+    },
+    {
+      "sender": "user",
+      "text": "zzzzzz"
+    },
+    {
+      "sender": "bot",
+      "text": "I'm sorry, I still don't recognise that term, and I don't want to guess about something official. The organisation that sent the letter can explain it to you—their phone number is usually printed at the top or bottom."
+    },
+    {
+      "sender": "user",
+      "text": "Moving to NL, do I need a permit?"
+    },
+    {
+      "sender": "bot",
+      "text": "Are you a citizen of an EU/EEA country (the 27 EU countries plus Norway, Iceland and Liechtenstein) or Switzerland? You can also just tell me your country."
+    },
+    {
+      "sender": "user",
+      "text": "Yes"
+    },
+    {
+      "sender": "bot",
+      "text": "Could you tell me which country you are from?"
+    },
+    {
+      "sender": "user",
+      "text": "Sweden"
+    },
+    {
+      "sender": "bot",
+      "text": "Got it—Sweden is an EU/EEA country."
+    },
+    {
+      "sender": "bot",
+      "text": "Are you planning to stay in the Netherlands for longer than 4 months? (Yes, longer than 4 months / No, 4 months or less)"
+    },
+    {
+      "sender": "user",
+      "text": "2 months"
+    },
+    {
+      "sender": "bot",
+      "text": "As a citizen of Sweden, since you are an EU/EEA/Swiss citizen staying 4 months or less, you do not need a residence permit and you do not have to register as a resident in the BRP. If you need a BSN (for example for work), you can register in the RNI (non-residents register) at an RNI municipality."
+    },
+    {
+      "sender": "bot",
+      "text": "Would you like step-by-step municipal registration instructions and the link for your city? You can say yes, or just name the Dutch city you're moving to."
+    },
+    {
+      "sender": "user",
+      "text": "No guide needed"
+    },
+    {
+      "sender": "bot",
+      "text": "No problem! You can check the website whenever you're ready."
+    },
+    {
+      "sender": "bot",
+      "text": "Is there anything else I can help you with today?"
+    },
+    {
+      "sender": "user",
+      "text": "no"
+    },
+    {
+      "sender": "bot",
+      "text": "Alright! Good luck, and feel free to come back anytime if you have another question. Goodbye!"
+    }
+  ]
+}

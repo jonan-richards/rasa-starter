@@ -1,11 +1,94 @@
 flows:
   pattern_chitchat:
-    description: Conversation repair flow for off-topic interactions that won't disrupt the main conversation. should not respond to greetings or anything else for which there is a flow defined
+    description: |
+      Handle ONLY genuine casual small talk or gratitude, such as "how are you?",
+      "thank you", "who are you?", or mid-flow clarification questions like
+      "why do you need to know that?".
+
+      Do NOT handle greetings, questions about letters, taxes,
+      Dutch terms, permits, moving/DigiD, housing issues, or answers
+      to questions asked by an active flow.
+
+      CRITICAL: Do NOT start this flow for gibberish, random keyboard
+      letters, or unclear inputs like "???", "asdf", "blabla", "zxcvbnm",
+      or "mnbvcxz" — those are NOT small talk and must trigger
+      CannotHandle (pattern_cannot_handle). Also do NOT start this flow
+      for off-topic or nonsense requests (e.g. "I would like to order a
+      pizza", "Where can I buy a used bicycle?", "Tell me a joke") —
+      those must trigger SearchAndReply (pattern_search).
     name: pattern chitchat
     steps:
-      - action: utter_free_chitchat_response
+      - action: action_answer_free_text
+
   pattern_search:
-    description: Flow for handling knowledge-based questions
+    description: |
+      Handle informational questions or off-topic / nonsense requests that
+      are not supported by the assistant's existing flows (e.g. "I would like
+      to order a pizza", "Where can I buy a used bicycle?", "What is the
+      weather today?", "Tell me a joke").
     name: pattern search
+    run_pattern_completed: false
     steps:
-      - action: utter_free_chitchat_response
+      - action: action_answer_free_text
+
+  pattern_human_handoff:
+    description: |
+      The user asks for a human or expresses distress that the bot cannot handle.
+      Give safety help or the right contact instead of a generic refusal.
+    name: pattern human handoff
+    steps:
+      - action: action_handle_human_handoff
+
+  pattern_continue_interrupted:
+    description: Cleanly drop superseded flows when the user switches to a new topic instead of interrupting later turns.
+    name: pattern continue interrupted
+    run_pattern_completed: false
+    steps:
+      - action: action_cancel_interrupted_flows
+
+  pattern_cancel_flow:
+    description: |
+      Handle a cancelled flow. Gibberish, off-topic detours, corrections and
+      mid-flow "why?" questions do NOT cancel the active flow: we answer and the
+      flow continues. A new question cancels the flow and is answered. Only a
+      genuine "stop / never mind" just cancels it.
+    name: pattern cancel flow
+    run_pattern_completed: false
+    steps:
+      - action: action_check_cancel
+        next:
+          - if: slots.cancel_mode == "keep"
+            then:
+              - set_slots:
+                  - cancel_mode: null
+                next: END
+          - else: do_cancel
+      - id: do_cancel
+        action: action_cancel_flow
+        next: after_cancel
+      - id: after_cancel
+        action: action_after_cancel
+
+  pattern_correction:
+    description: Conversation repair flow for managing user input changes or error corrections
+    name: pattern correction
+    steps:
+      - action: action_correct_flow_slot
+      - action: action_recheck_after_correction
+
+  pattern_skip_question:
+    description: |
+      The user did not answer the open question but said something else.
+      Answer it (or ask them to rephrase) and keep the conversation going.
+    name: pattern skip question
+    steps:
+      - action: action_answer_free_text
+
+  pattern_cannot_handle:
+    description: |
+      Handle messages the assistant could not understand or that are out of scope:
+      answer them if they are in scope after all, explain SettleNL's scope, or ask
+      the user to rephrase (and refer to the municipality after three tries).
+    name: pattern cannot handle
+    steps:
+      - action: action_answer_free_text
